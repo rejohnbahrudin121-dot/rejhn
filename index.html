@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOOM COINS</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>💣 BOOM COINS 🪙</h1>
+    <p>Collect coins. Avoid the BOOM!</p>
+  </header>
+
+  <div class="scoreboard">
+    <div>
+      SCORE
+      <div class="number" id="score">0</div>
+    </div>
+
+    <div>
+      BEST
+      <div class="number" id="best">0</div>
+    </div>
+  </div>
+
+  <p id="message">Choose a box to start!</p>
+
+  <div class="grid" id="grid"></div>
+
+  <h2 id="result">💥 BOOM! GAME OVER!</h2>
+
+  <button id="restart">🔄 PLAY AGAIN</button>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="music" loop preload="auto">
+    <source src="prank-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- PRANK SCREEN -->
+  <div id="loseScreen">
+    <h2>ANG POGI NI REJOHN</h2>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

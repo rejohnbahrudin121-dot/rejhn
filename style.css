@@ -1,0 +1,153 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #10152d, #25204b);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 25px 10px 10px;
+}
+
+h1 {
+  font-size: 38px;
+  color: #ffd700;
+  text-shadow: 0 0 15px orange;
+  margin-bottom: 5px;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin: 20px;
+}
+
+.scoreboard div {
+  background: #ffffff15;
+  padding: 12px 22px;
+  border-radius: 12px;
+}
+
+.number {
+  font-size: 25px;
+  color: #ffd700;
+  font-weight: bold;
+}
+
+#message {
+  min-height: 35px;
+  font-size: 18px;
+  color: #00eaff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 380px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 12px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #424b70, #252c4a);
+  border: 2px solid #64749e;
+  border-radius: 15px;
+  font-size: 35px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cell:active {
+  transform: scale(.9);
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin: 6px;
+}
+
+#restart {
+  background: #ffd700;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#result {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff5252;
+  display: none;
+}
+
+/* GAME OVER SCREEN */
+#loseScreen {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: christmasColors 0.9s infinite steps(1);
+}
+
+#loseScreen h2 {
+  color: white;
+  font-size: clamp(28px, 8vw, 48px);
+  padding: 20px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-shadow: 2px 3px 8px #00000080;
+}
+
+/* FAST COLOR CHANGING */
+@keyframes christmasColors {
+  0% {
+    background: blue;
+  }
+
+  33.33% {
+    background: green;
+  }
+
+  66.66% {
+    background: red;
+  }
+
+  100% {
+    background: blue;
+  }
+}
+
+@media (max-width: 400px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .grid {
+    gap: 9px;
+  }
+
+  .cell {
+    font-size: 29px;
+  }
+}
